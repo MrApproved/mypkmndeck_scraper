@@ -1,6 +1,6 @@
-# My Pokémon Deck - Scrapper
+# My Pokémon Deck - Scraper
 
-A NodeJS scrapper which uses [https://pkmncards.com/](https://pkmncards.com/) to grab all existing Pokémon cards hosted on the website and generates an array of cards with some details and the card image itself.
+A NodeJS scraper which uses [https://pkmncards.com/](https://pkmncards.com/) to grab all existing Pokémon cards hosted on the website and generates an array of cards with some details and the card image itself.
 
 ## Running Application
 
